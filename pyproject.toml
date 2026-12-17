@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "structured-decode-grammar-profiler"
+version = "0.1.0"
+description = "Profiles constrained JSON and CFG token masks for branching overhead, dead-end states, and mask latency"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+structured-decode-grammar-profiler = "structured_decode_grammar_profiler.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["structured_decode_grammar_profiler*"]
